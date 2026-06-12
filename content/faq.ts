@@ -7,12 +7,12 @@ export const faqs: FaqItem[] = [
   {
     question: "What areas do you cover?",
     answer:
-      "We are based in the South West of England and primarily serve Wiltshire, Somerset, Bath and the surrounding areas. We are happy to discuss projects further afield — please get in touch to discuss your location.",
+      "We are based in the South West of England and primarily serve Wiltshire, Somerset, Bath and the surrounding areas. We are happy to discuss projects further afield please get in touch to discuss your location.",
   },
   {
     question: "How do I get a quote for my project?",
     answer:
-      "The best way is to use our Get a Quote form, giving us as much detail as possible about your project — including any photos. We'll then arrange a site visit or consultation to discuss your requirements in person and provide a no-obligation quote.",
+      "The best way is to use our Get a Quote form, giving us as much detail as possible about your project including any photos. We'll then arrange a site visit or consultation to discuss your requirements in person and provide a no obligation quote.",
   },
   {
     question: "Do you work on listed buildings?",
@@ -27,7 +27,7 @@ export const faqs: FaqItem[] = [
   {
     question: "How long does a bespoke fireplace take to make?",
     answer:
-      "Lead times vary depending on complexity and our current workload, but most bespoke fireplaces take between 6–12 weeks from design sign-off to installation. We'll give you a realistic timeline when we quote and keep you updated throughout.",
+      "Lead times vary depending on complexity and our current workload, but most bespoke fireplaces take between 6–12 weeks from design sign off to installation. We'll give you a realistic timeline when we quote and keep you updated throughout.",
   },
   {
     question: "Can you restore or add an inscription to an existing memorial?",

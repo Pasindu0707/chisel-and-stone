@@ -135,11 +135,11 @@ export default function HomePage() {
               <div className="w-12 h-0.5 bg-stone-500 mb-6" />
               <p className="text-charcoal-400 leading-relaxed mb-4">
                 Based in the South West of England, we specialise in the timeless art of traditional
-                stonemasonry — proudly serving Wiltshire, Somerset and surrounding areas.
+                stonemasonry proudly serving Wiltshire, Somerset and surrounding areas.
               </p>
               <p className="text-charcoal-400 leading-relaxed mb-8">
                 With a commitment to heritage and craftsmanship, we create and restore stonework
-                with care, precision and pride — from historic buildings and churches to bespoke
+                with care, precision and pride from historic buildings and churches to bespoke
                 fireplaces and new architectural builds.
               </p>
               <Link href="/about" className="btn-outline">
@@ -301,7 +301,7 @@ export default function HomePage() {
               Ready to discuss your stonework?
             </h2>
             <p className="text-charcoal-200 mb-10 text-lg">
-              Get in touch for a free, no-obligation quote. We work on projects of all scales
+              Get in touch for a free, no obligation quote. We work on projects of all scales
               across Wiltshire, Somerset and the South West.
             </p>
             <div className="flex flex-wrap gap-4 justify-center">

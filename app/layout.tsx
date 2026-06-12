@@ -22,7 +22,7 @@ const lato = Lato({
 export const metadata: Metadata = {
   metadataBase: new URL("https://chiselandstoneltd.co.uk"),
   title: {
-    default: "Chisel & Stone Ltd | Traditional Stonemasonry — Wiltshire & Somerset",
+    default: "Chisel & Stone Ltd | Traditional Stonemasonry Wiltshire & Somerset",
     template: "%s | Chisel & Stone Ltd",
   },
   description:
