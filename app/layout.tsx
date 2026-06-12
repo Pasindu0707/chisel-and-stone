@@ -59,6 +59,11 @@ export const metadata: Metadata = {
     description: "Expert stonemasonry across Wiltshire & Somerset.",
     images: ["https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/fireplace.webp"],
   },
+  icons: {
+    icon: "https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/favicon.png",
+    shortcut: "https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/favicon.png",
+    apple: "https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/favicon.png",
+  },
   robots: {
     index: true,
     follow: true,

@@ -22,7 +22,8 @@ export default function Footer() {
               alt="Chisel & Stone Ltd"
               width={180}
               height={50}
-              className="h-12 w-auto brightness-0 invert mb-5"
+              className="h-12 w-auto mb-5"
+              style={{ filter: "brightness(0) invert(1)" }}
             />
             <p className="text-sm text-charcoal-200 leading-relaxed max-w-xs">
               Traditional stonemasonry serving Wiltshire, Somerset and the South West.

@@ -46,7 +46,7 @@ export default function Header() {
               alt="Chisel & Stone Ltd — Traditional Stonemasonry"
               width={220}
               height={60}
-              className="h-14 w-auto"
+              className="h-9 sm:h-11 lg:h-14 w-auto"
               priority
             />
           </Link>
@@ -72,7 +72,7 @@ export default function Header() {
           <div className="flex items-center gap-3">
             <Link
               href="/contact#quote-form"
-              className="hidden sm:inline-flex btn-primary text-xs"
+              className="hidden lg:inline-flex btn-primary text-xs"
             >
               Get a Quote
             </Link>
