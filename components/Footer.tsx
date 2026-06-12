@@ -17,14 +17,15 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           {/* Brand */}
           <div>
-            <Image
-              src="https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/Logo.webp"
-              alt="Chisel & Stone Ltd"
-              width={180}
-              height={50}
-              className="h-12 w-auto mb-5"
-              style={{ filter: "brightness(0) invert(1)" }}
-            />
+            <div className="inline-block bg-cream-100 px-3 py-2 rounded mb-5">
+              <Image
+                src="https://chiselandstoneltd.co.uk/wp-content/uploads/2026/05/Logo.webp"
+                alt="Chisel & Stone Ltd"
+                width={160}
+                height={44}
+                className="h-10 w-auto"
+              />
+            </div>
             <p className="text-sm text-charcoal-200 leading-relaxed max-w-xs">
               Traditional stonemasonry serving Wiltshire, Somerset and the South West.
               Preserving craft. Honouring heritage.

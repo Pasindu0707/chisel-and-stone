@@ -70,12 +70,11 @@ export default function Header() {
 
           {/* CTA + hamburger */}
           <div className="flex items-center gap-3">
-            <Link
-              href="/contact#quote-form"
-              className="hidden lg:inline-flex btn-primary text-xs"
-            >
-              Get a Quote
-            </Link>
+            <div className="hidden lg:block">
+              <Link href="/contact#quote-form" className="btn-primary text-xs">
+                Get a Quote
+              </Link>
+            </div>
             <button
               aria-label={menuOpen ? "Close menu" : "Open menu"}
               aria-expanded={menuOpen}
