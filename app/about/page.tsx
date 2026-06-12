@@ -21,7 +21,7 @@ const values = [
   {
     title: "Craftsmanship",
     description:
-      "Every piece is hand-carved using traditional techniques — no shortcuts, no substitutes. Quality you can see and touch.",
+      "Every piece is hand-carved using traditional techniques no shortcuts, no substitutes. Quality you can see and touch.",
   },
   {
     title: "Precision",
@@ -87,7 +87,7 @@ export default function AboutPage() {
                   At Chisel &amp; Stone, we specialise in the timeless art of traditional stonemasonry,
                   proudly serving Wiltshire, Somerset and surrounding areas. With a commitment to
                   heritage and craftsmanship, we create and restore stonework with care, precision
-                  and pride — from historic buildings and churches to bespoke fireplaces and new
+                  and pride from historic buildings and churches to bespoke fireplaces and new
                   architectural builds.
                 </p>
                 <p>
@@ -160,7 +160,7 @@ export default function AboutPage() {
                 country estates to churches, listed buildings and urban developments.
               </p>
               <p className="text-charcoal-400 leading-relaxed mb-8">
-                For the right project, we are happy to travel further — please get in touch to
+                For the right project, we are happy to travel further please get in touch to
                 discuss your location.
               </p>
               <ul className="grid grid-cols-2 gap-2">

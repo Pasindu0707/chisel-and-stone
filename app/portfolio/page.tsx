@@ -28,7 +28,7 @@ export default function PortfolioPage() {
             <h1 className="font-heading text-5xl sm:text-6xl text-white">Portfolio</h1>
             <div className="w-12 h-0.5 bg-stone-500 mx-auto mt-6" />
             <p className="text-cream-300/80 mt-6 max-w-2xl mx-auto text-lg leading-relaxed">
-              A selection of our recent stonemasonry projects — each one crafted with precision,
+              A selection of our recent stonemasonry projects each one crafted with precision,
               care and pride.
             </p>
           </AnimatedSection>
@@ -50,7 +50,7 @@ export default function PortfolioPage() {
               Like what you see?
             </h2>
             <p className="text-white/80 mb-8">
-              Get in touch to discuss your project — we&apos;d love to help.
+              Get in touch to discuss your project we&apos;d love to help.
             </p>
             <a href="/contact#quote-form" className="btn-outline-white">
               Get a Free Quote

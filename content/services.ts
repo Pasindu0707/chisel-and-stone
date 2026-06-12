@@ -14,7 +14,7 @@ export const services: Service[] = [
     title: "Hand Carved Fireplaces",
     icon: "🔥",
     shortDescription:
-      "Bespoke limestone fireplaces hand-carved to your exact specification — a timeless centrepiece for any room.",
+      "Bespoke limestone fireplaces hand-carved to your exact specification a timeless centrepiece for any room.",
     description:
       "We design and carve bespoke fireplaces from natural limestone and other fine stones. Every piece is crafted by hand to your exact specification, incorporating custom details, mouldings, and architectural features that make each fireplace truly unique.",
     bullets: [
@@ -34,7 +34,7 @@ export const services: Service[] = [
     shortDescription:
       "Stone walls, arches, window surrounds, flooring and garden features for listed and new-build properties.",
     description:
-      "From intricate window and door surrounds to sweeping garden walls and bespoke paving, our architectural masonry work brings enduring character to any property — whether a historic listed building or a modern extension.",
+      "From intricate window and door surrounds to sweeping garden walls and bespoke paving, our architectural masonry work brings enduring character to any property whether a historic listed building or a modern extension.",
     bullets: [
       "Stone walls, arches and vaulting",
       "Window and door surrounds",
@@ -59,7 +59,7 @@ export const services: Service[] = [
       "Structural consolidation of historic masonry",
       "Listed building and church restoration",
       "Working with conservation officers",
-      "Traditional methods — no Portland cement",
+      "Traditional methods no Portland cement",
     ],
     featured: true,
   },
@@ -86,9 +86,9 @@ export const services: Service[] = [
     title: "Specialist Stone Cleaning",
     icon: "✨",
     shortDescription:
-      "Expert cleaning of listed buildings, monuments, walls and garden features — graffiti removal, moss treatment and weathering.",
+      "Expert cleaning of listed buildings, monuments, walls and garden features graffiti removal, moss treatment and weathering.",
     description:
-      "Years of weathering, moss, lichen and pollution can mask the beauty of natural stone. We use specialist, stone-safe cleaning systems to restore stonework without causing damage — from private garden walls to Grade I listed monuments.",
+      "Years of weathering, moss, lichen and pollution can mask the beauty of natural stone. We use specialist, stone-safe cleaning systems to restore stonework without causing damage from private garden walls to Grade I listed monuments.",
     bullets: [
       "Graffiti removal from all stone types",
       "Moss, lichen and algae treatment",
@@ -104,7 +104,7 @@ export const services: Service[] = [
     title: "Subcontracting & Site Work",
     icon: "🏗️",
     shortDescription:
-      "High-quality masonry supply for residential, commercial and extension projects — carved on-site or supply-only.",
+      "High-quality masonry supply for residential, commercial and extension projects carved on-site or supply-only.",
     description:
       "We work alongside builders, architects and developers to supply high-quality hand-carved masonry for any project. Whether you need stonework carved and installed on-site, or prefer a supply-only arrangement, we can accommodate any working relationship.",
     bullets: [

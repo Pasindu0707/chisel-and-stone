@@ -71,7 +71,7 @@ export default function ContactPage() {
               <div className="w-12 h-0.5 bg-stone-500 mb-8" />
               <p className="text-charcoal-400 leading-relaxed mb-10">
                 Whether you have a firm project in mind or are just starting to explore your
-                options, we&apos;re happy to help. Fill in the form, call, or drop us an email —
+                options, we&apos;re happy to help. Fill in the form, call, or drop us an email
                 we&apos;ll get back to you promptly.
               </p>
 

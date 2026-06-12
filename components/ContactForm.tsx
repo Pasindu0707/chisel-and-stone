@@ -153,7 +153,7 @@ export default function ContactForm({ isQuoteForm = false }: ContactFormProps) {
           className="w-full border border-stone-200 bg-white px-4 py-3 text-sm text-charcoal-900 placeholder:text-charcoal-200 focus:outline-none focus:border-stone-500 transition-colors resize-none"
           placeholder={
             isQuoteForm
-              ? "Tell us about your project — dimensions, stone type, style, timescale…"
+              ? "Tell us about your project dimensions, stone type, style, timescale…"
               : "How can we help you?"
           }
         />
